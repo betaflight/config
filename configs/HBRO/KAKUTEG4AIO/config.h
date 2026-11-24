@@ -28,6 +28,7 @@
 
 #define USE_ACC
 #define USE_ACC_SPI_ICM42688P
+#define USE_ACCGYRO_LSM6DSK320X
 #define USE_BARO
 #define USE_BARO_DPS310
 #define USE_BARO_MS5611
