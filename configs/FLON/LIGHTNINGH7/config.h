@@ -217,8 +217,10 @@
 
 // Analogue MAX7456 is declared on SPI4 per the SPRacingH7 design. The
 // Lightning H7 is advertised with a "graphical vector OSD" (SPRacing
-// Pixel OSD), which is a different device -- if no MAX7456 is found
-// the FC simply falls back to MSP OSD over a UART (DJI/HD goggles).
+// Pixel OSD), which is a different device. If no MAX7456 is fitted
+// there is no OSD by default: for a digital HD VTX, enable MSP
+// DisplayPort on the UART the VTX is wired to (Ports tab). This
+// header does not assign that UART.
 #define USE_MAX7456
 #define MAX7456_SPI_INSTANCE    SPI4
 #define MAX7456_SPI_CS_PIN      PE11
