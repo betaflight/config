@@ -134,7 +134,7 @@
 #define DEFAULT_VOLTAGE_METER_SCALE  110
 #define DEFAULT_CURRENT_METER_SOURCE CURRENT_METER_ADC
 
-#define BOX_USER1_NAME               "12V OFF"
+#define BOX_USER1_NAME               "12V SWITCH"
 #define PINIO1_PIN                   PC15  // +12V_EN, high enables the regulator
 #define PINIO1_CONFIG                129   // Keep 12 V on until USER1 is active
 #define PINIO1_BOX                   40
