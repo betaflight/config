@@ -37,12 +37,14 @@
 #define USE_BARO_DPS310
 
 
-#define MOTOR1_PIN         	 PB0
-#define MOTOR2_PIN         	 PB1
-#define MOTOR3_PIN         	 PB10
-#define MOTOR4_PIN           PB11
-#define SERVO1_PIN           PC8
-#define SERVO2_PIN           PC9
+#define MOTOR1_PIN         	 PC9
+#define MOTOR2_PIN         	 PC8
+#define MOTOR3_PIN         	 PC7
+#define MOTOR4_PIN           PC6
+#define SERVO1_PIN           PB0
+#define SERVO2_PIN           PB1
+#define SERVO3_PIN           PB10
+#define SERVO4_PIN           PB11
 #define LED_STRIP_PIN        PB8
 #define BEEPER_PIN           PB9
 
@@ -51,14 +53,13 @@
 #define UART3_TX_PIN         PC10
 #define UART4_TX_PIN         PA0
 #define UART5_TX_PIN         PC12
-#define UART6_TX_PIN         PC6
 #define UART1_RX_PIN         PA10
 #define UART2_RX_PIN         PA3
 #define UART3_RX_PIN         PC11
 #define UART4_RX_PIN         PA1
 #define UART5_RX_PIN         PD2
-#define UART6_RX_PIN         PC7
-
+#define I2C1_SCL_PIN         PB6
+#define I2C1_SDA_PIN         PB7
 #define LED0_PIN             PC0
 #define LED1_PIN             PC1
 #define PINIO1_PIN           PC15
@@ -80,14 +81,16 @@
 #define GYRO_1_CS_PIN        PA4
 
 #define TIMER_PIN_MAPPING \
-    TIMER_PIN_MAP( 0, PB0 , 2,  0) \
-    TIMER_PIN_MAP( 1, PB1 , 2,  0) \
-    TIMER_PIN_MAP( 2, PB10, 1,  0) \
-    TIMER_PIN_MAP( 3, PB11, 1,  0) \
-    TIMER_PIN_MAP( 4, PC8 , 2, -1) \
-    TIMER_PIN_MAP( 5, PC9 , 2, -1) \
-    TIMER_PIN_MAP( 6, PB8 , 1, -1) \
-    TIMER_PIN_MAP( 7, PB9 , 1, -1) 
+    TIMER_PIN_MAP( 0, PC9 , 2,  0) \
+    TIMER_PIN_MAP( 1, PC8 , 2,  0) \
+    TIMER_PIN_MAP( 2, PC7,  2,  0) \
+    TIMER_PIN_MAP( 3, PC6,  2,  0) \
+    TIMER_PIN_MAP( 4, PB0 , 2, -1) \
+    TIMER_PIN_MAP( 5, PB1 , 2, -1) \
+    TIMER_PIN_MAP( 6, PB10, 1, -1) \
+    TIMER_PIN_MAP( 7, PB11, 1, -1) \
+    TIMER_PIN_MAP( 8, PB8 , 1, -1) \
+    TIMER_PIN_MAP( 9, PB9 , 1, -1) 
 	
 #define ADC1_DMA_OPT 0
 
@@ -104,5 +107,8 @@
 #define SYSTEM_HSE_MHZ 8
 #define MAX7456_SPI_INSTANCE SPI2
 #define PINIO1_BOX 40
+#define PINIO1_CONFIG 1
+#define BOX_USER1_NAME "BECEN"
 #define GYRO_1_SPI_INSTANCE SPI1
+#define DEFAULT_ALIGN_BOARD_YAW 90
 #define SERIALRX_UART SERIAL_PORT_USART2
