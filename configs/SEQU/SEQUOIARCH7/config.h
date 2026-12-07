@@ -39,8 +39,8 @@
 #define USE_BARO_DPS310
 
 #define USE_GYRO_CLKIN
-#define GYRO_1_CLKIN_PIN         PA15
-#define GYRO_2_CLKIN_PIN         PA15
+#define GYRO_1_CLKIN_PIN        PA15
+#define GYRO_2_CLKIN_PIN        PA15
 
 #define BEEPER_PIN              PE9
 
