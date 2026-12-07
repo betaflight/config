@@ -154,7 +154,6 @@
 #define PINIO2_BOX                      41
 #define BOX_USER2_NAME                  "CAM SWITCH"
 #define PINIO3_BOX                      42
-#define PINIO3_CONFIG                   1
 
 #define BEEPER_INVERTED
 
