@@ -157,5 +157,4 @@
 
 #define BEEPER_INVERTED
 
-#define GYRO_1_ALIGN                    CW0_DEG
 #define GYRO_2_ALIGN                    CW90_DEG
