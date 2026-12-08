@@ -21,6 +21,8 @@
 
 #pragma once
 
+// OpenFC Lite rev3.3: https://github.com/OpenDrone-hw/OpenFC-Lite/tree/rev3.3
+
 #define FC_TARGET_MCU        RP2350B
 #define BOARD_NAME           OPENFC_LITE
 #define MANUFACTURER_ID      ODRO
@@ -77,7 +79,7 @@
 #define SERIALRX_PROVIDER    SERIALRX_CRSF
 #define SERIALRX_UART        SERIAL_PORT_UART1
 
-// PIO UART0: receiver connector
+// PIO UART0: free 4-pin connector and pads
 #define PIOUART0_TX_PIN      PA2
 #define PIOUART0_RX_PIN      PA3
 

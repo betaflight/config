@@ -21,6 +21,8 @@
 
 #pragma once
 
+// OpenFC Lite Mini rev3.3: https://github.com/OpenDrone-hw/OpenFC-Lite-Mini/tree/rev3.3
+
 #define FC_TARGET_MCU        RP2350A
 #define BOARD_NAME           OPENFC_LITE_MINI
 #define MANUFACTURER_ID      ODRO
