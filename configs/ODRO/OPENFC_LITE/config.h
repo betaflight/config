@@ -105,6 +105,7 @@
 #define PINIO1_PIN           PA11
 #define PINIO1_CONFIG        129
 #define PINIO1_BOX           40
+#define BOX_USER1_NAME       "VTX POWER"
 
 #define ADC_VBAT_PIN         PA41
 #define ADC_CURR_PIN         PA40
