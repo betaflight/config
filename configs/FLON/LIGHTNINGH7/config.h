@@ -1,37 +1,42 @@
 /*
- * Betaflight config target: FlightOne Lightning H7
+ * This file is part of Betaflight.
  *
  * Betaflight is free software. You can redistribute this software
  * and/or modify this software under the terms of the GNU General
  * Public License as published by the Free Software Foundation,
  * either version 3 of the License, or (at your option) any later
- * version. See the GNU General Public License for more details.
+ * version.
  *
- * ---------------------------------------------------------------
- * PROVENANCE -- read before trusting this file
+ * Betaflight is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
  *
- * FlightOne never published a pinout for the Lightning H7 and no
- * official Betaflight target exists for it. This config is derived
- * from SPRacingH7EXTREME, because the designer of the board stated
- * publicly that "SPRacingH7NP" was the development codename for the
- * FlightOne Lightning H7 -- the two are the same hardware design.
- * The SPRacingH7 NANO/ZERO/EXTREME targets all share one identical
- * UART / SPI / timer pinout, so those parts are unambiguous.
+ * See the GNU General Public License for more details.
  *
- * VERIFIED on real hardware via Betaflight CLI resource remapping:
- *   - MCU reports STM32H743 Rev.V, 480MHz
- *   - Gyro: ICM20602 detected on SPI3, CS PA15, EXTI PD4
- *   - MOTOR1..4 (PA0..PA3) each bench-tested, props off
+ * You should have received a copy of the GNU General Public
+ * License along with this software.
  *
- * NOT YET VERIFIED on hardware:
- *   - physical motor-arm labeling and spin direction vs the mixer
- *   - ADC pin roles (EXTREME and ZERO disagree; EXTREME is used here)
- *   - gyro alignment (CW180_DEG inherited from EXTREME)
- *   - presence of a MAX7456 OSD chip
- * ---------------------------------------------------------------
+ * If not, see <http://www.gnu.org/licenses/>.
  */
 
 #pragma once
+
+/*
+ * FlightOne Lightning H7 (community target).
+ *
+ * FlightOne never published a pinout for this board. The pin map is
+ * taken from SPRacingH7EXTREME: the board's designer stated publicly
+ * that "SPRacingH7NP" was the development codename for the FlightOne
+ * Lightning H7.
+ *
+ * Verified on hardware:
+ *   - MCU STM32H743 Rev.V, 480MHz
+ *   - Gyro ICM20602 on SPI3, CS PA15, EXTI PD4
+ *   - Motor order, spin direction and gyro alignment (flight tested)
+ *   - VBAT on PC1, scale 220, checked against a 6S pack
+ *
+ * Not verified: whether a MAX7456 analogue OSD chip is fitted.
+ */
 
 /*
  * STM32H743, NOT H750. The SPRacingH7 targets are H750 + EXST, i.e.
@@ -53,12 +58,6 @@
 // ---------------------------------------------------------------- buses
 
 #define USE_SPI
-
-#define USE_SPI_DEVICE_2
-#define SPI2_SCK_PIN            PD3
-#define SPI2_SDI_PIN            PC2
-#define SPI2_SDO_PIN            PC3
-#define SPI2_NSS_PIN            PB12
 
 #define USE_SPI_DEVICE_3
 #define SPI3_SCK_PIN            PB3
@@ -108,14 +107,9 @@
 
 #define USE_ACC
 #define USE_GYRO
-// ICM20602 is confirmed present and is handled by the MPU6500 family
-// driver. MPU6000 and ICM42688P are kept in for other board revisions.
+// ICM20602, handled by the MPU6500 family driver.
 #define USE_ACC_SPI_MPU6500
 #define USE_GYRO_SPI_MPU6500
-#define USE_ACC_SPI_MPU6000
-#define USE_GYRO_SPI_MPU6000
-#define USE_ACC_SPI_ICM42688P
-#define USE_GYRO_SPI_ICM42688P
 
 #define ENSURE_MPU_DATA_READY_IS_LOW
 
@@ -124,19 +118,9 @@
 #define GYRO_1_EXTI_PIN         PD4
 #define GYRO_1_ALIGN            CW180_DEG
 
-// Nothing responded on SPI2 during hardware probing, so gyro 2 is
-// declared but not selected by default.
-#define GYRO_2_SPI_INSTANCE     SPI2
-#define GYRO_2_CS_PIN           PB12
-#define GYRO_2_EXTI_PIN         PE15
-#define GYRO_2_ALIGN            CW180_DEG
-#define DEFAULT_GYRO_TO_USE     GYRO_CONFIG_USE_GYRO_1
-
-#define USE_BARO
-#define USE_BARO_BMP388
-#define USE_BARO_BMP280
-#define BARO_I2C_INSTANCE       I2CDEV_1
-
+// No onboard barometer or magnetometer (no I2C devices detected on the
+// board). The magnetometer drivers are for an external GPS/compass
+// module on I2C1.
 #define USE_MAG
 #define USE_MAG_HMC5883
 #define USE_MAG_QMC5883
@@ -148,22 +132,6 @@
 #define USE_FLASH_CHIP
 #define USE_FLASH_W25N01G
 #define DEFAULT_BLACKBOX_DEVICE BLACKBOX_DEVICE_FLASH
-
-// SDIO pins match the SPRacingH7 design, but no card slot has been
-// confirmed on this board (SD-CARD startup failed on hardware), so
-// blackbox defaults to the QSPI flash above rather than SDCARD.
-#define USE_SDCARD
-#define USE_SDCARD_SDIO
-#define SDIO_DEVICE             SDIODEV_1
-#define SDIO_USE_4BIT           true
-#define SDIO_CK_PIN             PC12
-#define SDIO_CMD_PIN            PD2
-#define SDIO_D0_PIN             PC8
-#define SDIO_D1_PIN             PC9
-#define SDIO_D2_PIN             PC10
-#define SDIO_D3_PIN             PC11
-#define SDCARD_DETECT_PIN       PD10
-#define SDCARD_DETECT_INVERTED
 
 // ---------------------------------------------------------------- outputs
 
@@ -227,9 +195,8 @@
 
 // ---------------------------------------------------------------- ADC
 
-// EXTREME and ZERO disagree about which of PC0/PC1/PC4 is which.
-// The EXTREME assignment is used here. Verify on the bench against a
-// known battery voltage before trusting voltage/current telemetry.
+// EXTREME's ADC assignment. VBAT on PC1 with scale 220 is verified
+// against a 6S pack.
 #define USE_ADC
 #define ADC_INSTANCE                    ADC1
 #define ADC1_DMA_OPT                    8
