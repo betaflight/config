@@ -37,7 +37,6 @@
 #define USE_MAX7456
 #define USE_BARO
 #define USE_BARO_DPS310
-#define USE_SDCARD
 #define USE_SDCARD_SDIO
 
 #define USE_GYRO_CLKIN
