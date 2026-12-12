@@ -54,12 +54,15 @@
 #define VTX_MSP_UART         SERIAL_PORT_USART2      
 
 #define BEEPER_PIN           PA15
-#define MOTOR1_PIN           PB0
-#define MOTOR2_PIN           PB1
-#define MOTOR3_PIN           PA0
-#define MOTOR4_PIN           PA1
-#define MOTOR5_PIN           PA2
-#define MOTOR6_PIN           PA3
+// Motor output numbering revised: M1-M4 use GPIOA.
+// On earlier PCBs, connect ESC1-4 to physical pads labelled M3-M6.
+// New M5/M6 correspond to earlier pads M1/M2; M7/M8 are unchanged.
+#define MOTOR1_PIN           PA0
+#define MOTOR2_PIN           PA1
+#define MOTOR3_PIN           PA2
+#define MOTOR4_PIN           PA3
+#define MOTOR5_PIN           PB0
+#define MOTOR6_PIN           PB1
 #define MOTOR7_PIN           PD12
 #define MOTOR8_PIN           PD13
 #define SERVO1_PIN           PE5
@@ -129,12 +132,12 @@
 
 // H743 DMAMUX: separate streams for each motor channel and the LED strip.
 #define TIMER_PIN_MAPPING \
-    TIMER_PIN_MAP( 0, PB0 , 2,  0) \
-    TIMER_PIN_MAP( 1, PB1 , 2,  1) \
-    TIMER_PIN_MAP( 2, PA0 , 2,  2) \
-    TIMER_PIN_MAP( 3, PA1 , 2,  3) \
-    TIMER_PIN_MAP( 4, PA2 , 2,  4) \
-    TIMER_PIN_MAP( 5, PA3 , 2,  5) \
+    TIMER_PIN_MAP( 0, PA0 , 2,  0) \
+    TIMER_PIN_MAP( 1, PA1 , 2,  1) \
+    TIMER_PIN_MAP( 2, PA2 , 2,  2) \
+    TIMER_PIN_MAP( 3, PA3 , 2,  3) \
+    TIMER_PIN_MAP( 4, PB0 , 2,  4) \
+    TIMER_PIN_MAP( 5, PB1 , 2,  5) \
     TIMER_PIN_MAP( 6, PD12, 1,  6) \
     TIMER_PIN_MAP( 7, PD13, 1,  7) \
     TIMER_PIN_MAP( 8, PE5 , 1, -1) \
