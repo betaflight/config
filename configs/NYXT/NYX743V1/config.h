@@ -118,7 +118,7 @@
     PC9 -  TIM8_CH4
     PE9 -  TIM1_CH1
     PE11 - TIM1_CH2
-    PE13 - TIM1_CH3 
+    PE13 - TIM1_CH3
     PE14 - TIM1_CH4
     PD12 - TIM4_CH1
     PD13 - TIM4_CH2
