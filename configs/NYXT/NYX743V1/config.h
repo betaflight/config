@@ -158,9 +158,7 @@
 #define BEEPER_INVERTED
 #define DEFAULT_GYRO_TO_USE                 GYRO_CONFIG_USE_GYRO_BOTH
 #define GYRO_1_SPI_INSTANCE                 SPI1
-#define GYRO_1_ALIGN                        CW0_DEG
 #define GYRO_2_SPI_INSTANCE                 SPI4
-#define GYRO_2_ALIGN                        CW0_DEG
 #define MAX7456_SPI_INSTANCE                SPI3
 #define SDCARD_DETECT_INVERTED
 #define PINIO1_BOX 40
