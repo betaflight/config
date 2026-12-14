@@ -74,6 +74,7 @@ This is the official list of manufacturer ids (`manufacturer_id` in the target c
 |GEPR|GEPRC|https://geprc.com/|
 |GEUP|Gear Up|https://takeyourgear.com/|
 |GFPV|GE-FPV|http://www.ge-fpv.com/|
+|GHFP|GEEHY HXW FPV|https://github.com/Alden-wrk|
 |GMRC|Great Mountain RC|https://github.com/shanggl|
 |HAMO|Happymodel|http://www.happymodel.cn/|
 |HARC|HAKRC|https://www.hakrc.com/|
@@ -159,4 +160,3 @@ This is the official list of manufacturer ids (`manufacturer_id` in the target c
 |ZERO|Zerodrag|https://zerodrag.in/|
 |ZEXM|Shenzhen Zexin Future Technology Co., Ltd|http://zexfpv.com/|
 |ZTWF|Shenzhen ZTW Model Science & Technology Co., Ltd|https://www.ztw-esc.com/|
-|GHFP|GEEHY HXW FPV|https://github.com/Alden-wrk|
