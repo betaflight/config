@@ -123,8 +123,3 @@
 #define GYRO_1_SPI_INSTANCE             SPI1
 #define GYRO_1_ALIGN                    CW180_DEG_FLIP
 #define MAX7456_SPI_INSTANCE            SPI4
-
-
-
-
-
