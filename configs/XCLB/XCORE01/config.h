@@ -115,6 +115,8 @@
 #define GYRO_1_CLKIN_PIN     PE9  //ATIM1_CH1
 #define ADC_VBAT_PIN         PC0
 #define ADC_CURR_PIN         PC1
+// #define ADC_VBAT2_PIN        PB1
+// #define ADC_CURR2_PIN        PJ0
 #define ADC_EXTERNAL1_PIN    PC4
 #define ADC_RSSI_PIN         PC5
 
