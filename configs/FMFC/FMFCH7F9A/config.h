@@ -45,7 +45,9 @@
 #define USE_MAG_IST8310
 #endif
 
+#ifndef USE_GPS
 #define USE_GPS                  // 启用GPS功能
+#endif
 #define USE_GPS_UBLOX            // 启用GPS_UBLOX   
 #define USE_GPS_NMEA             // 启用GPS_NMEA 
 #define USE_GPS_AUTO_BAUD        // 启用自动波特率检测
