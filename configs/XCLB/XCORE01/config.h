@@ -44,7 +44,6 @@
 #define USE_ACCGYRO_BMI270
 #define USE_ACCGYRO_BMI423
 
-#define USE_MAG
 #define USE_BARO
 #define USE_BARO_BMP388 // This driver also detects BMP390.
 #define USE_BARO_DPS310
@@ -52,8 +51,6 @@
 #define USE_GYRO_CLKIN
 #define USE_BLACKBOX
 #define USE_SDCARD
-#define USE_PINIO
-#define USE_LED_STRIP
 
 #define BEEPER_PIN           PA15 //GTIMA1_CH1
 #define MOTOR1_PIN           PA0  //GTIMA4_CH1
@@ -118,8 +115,6 @@
 #define GYRO_1_CLKIN_PIN     PE9  //ATIM1_CH1
 #define ADC_VBAT_PIN         PC0
 #define ADC_CURR_PIN         PC1
-// #define ADC_VBAT2_PIN        PB1
-// #define ADC_CURR2_PIN        PJ0
 #define ADC_EXTERNAL1_PIN    PC4
 #define ADC_RSSI_PIN         PC5
 
@@ -131,19 +126,19 @@
 #define MAX7456_SPI_CS_PIN   SPI3_NSS_PIN
 
 #define TIMER_PIN_MAPPING \
-    TIMER_PIN_MAP( 0, MOTOR1_PIN , 2,  1)\
-    TIMER_PIN_MAP( 1, MOTOR2_PIN , 2,  2)\
-    TIMER_PIN_MAP( 2, MOTOR3_PIN , 2,  3)\
-    TIMER_PIN_MAP( 3, MOTOR4_PIN , 2,  4)\
-    TIMER_PIN_MAP( 4, MOTOR5_PIN , 1,  5)\
-    TIMER_PIN_MAP( 5, MOTOR6_PIN , 1,  6)\
-    TIMER_PIN_MAP( 6, MOTOR7_PIN , 2,  7)\
-    TIMER_PIN_MAP( 7, MOTOR8_PIN , 2, 11)\
-    TIMER_PIN_MAP( 8, SERVO1_PIN , 3,  -1)\
-    TIMER_PIN_MAP( 9, SERVO2_PIN , 3,  -1)\
-    TIMER_PIN_MAP( 10, BEEPER_PIN , 1,  -1)\
-    TIMER_PIN_MAP( 11, LED_STRIP_PIN , 1,  0)\
-    TIMER_PIN_MAP( 12, GYRO_1_CLKIN_PIN , 1,  -1)
+    TIMER_PIN_MAP( 0, MOTOR1_PIN,       2,  0) \
+    TIMER_PIN_MAP( 1, MOTOR2_PIN,       2,  1) \
+    TIMER_PIN_MAP( 2, MOTOR3_PIN,       2,  2) \
+    TIMER_PIN_MAP( 3, MOTOR4_PIN,       2,  3) \
+    TIMER_PIN_MAP( 4, MOTOR5_PIN,       1,  4) \
+    TIMER_PIN_MAP( 5, MOTOR6_PIN,       1,  5) \
+    TIMER_PIN_MAP( 6, MOTOR7_PIN,       2,  6) \
+    TIMER_PIN_MAP( 7, MOTOR8_PIN,       2,  7) \
+    TIMER_PIN_MAP( 8, SERVO1_PIN,       3, -1) \
+    TIMER_PIN_MAP( 9, SERVO2_PIN,       3, -1) \
+    TIMER_PIN_MAP(10, BEEPER_PIN,       1, -1) \
+    TIMER_PIN_MAP(11, LED_STRIP_PIN,    1, 11) \
+    TIMER_PIN_MAP(12, GYRO_1_CLKIN_PIN, 1, -1)
 
 #define ADC_INSTANCE        ADC1
 #define ADC1_DMA_OPT        8
@@ -157,8 +152,6 @@
 #define BOX_USER1_NAME               "10V_ENABLE"
 #define BOX_USER2_NAME               "CAM1/CAM2"
 #define PINIO1_CONFIG                129 // Inverted push-pull; default 10V on
-#define PINIO2_CONFIG                1   // Push-pull; default CAM1, USER2 selects CAM2
-#define PINIO3_CONFIG                129
 #define BARO_I2C_INSTANCE            I2CDEV_10
 #define MAG_I2C_INSTANCE             I2CDEV_2
 #define GYRO_1_SPI_INSTANCE          SPI1
@@ -169,8 +162,6 @@
 #define GPS_UART                     SERIAL_PORT_UART9
 #define SERIALRX_UART                SERIAL_PORT_USART1
 #define ESC_SENSOR_UART              SERIAL_PORT_USART3
-#define SDCARD_DETECT_INVERTED
-#define SDCARD_DETECT_PIN            NONE
 #define SDIO_DEVICE                  SDIODEV_1
 #define SDIO_USE_4BIT                1
 #define DEFAULT_BLACKBOX_DEVICE      BLACKBOX_DEVICE_SDCARD
@@ -179,5 +170,4 @@
 #define DEFAULT_DSHOT_BITBANG        DSHOT_BITBANG_ON
 #define DEFAULT_CURRENT_METER_SOURCE CURRENT_METER_ADC
 #define DEFAULT_VOLTAGE_METER_SOURCE VOLTAGE_METER_ADC
-#define DEFAULT_VOLTAGE_METER_SCALE  110
 #define BEEPER_INVERTED
