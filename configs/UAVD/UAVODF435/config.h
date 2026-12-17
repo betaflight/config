@@ -42,8 +42,6 @@
 
 #define USE_FLASH
 #define USE_FLASH_M25P16
-#define USE_FLASH_W25N01G
-#define USE_FLASH_W25Q128FV
 
 #define USE_BARO
 #define USE_BARO_BMP280
@@ -52,6 +50,7 @@
 #define USE_MAX7456
 
 #define BEEPER_PIN           PB2
+#define BEEPER_INVERTED
 
 #define LED0_PIN             PC3
 #define LED_STRIP_PIN        PB1
@@ -111,6 +110,8 @@
 #define GYRO_1_SPI_INSTANCE  SPI1
 #define GYRO_1_EXTI_PIN      PC15
 #define GYRO_1_CS_PIN        PC14
+#define USE_GYRO_CLKIN
+#define GYRO_1_CLKIN_PIN     PA15
 #define GYRO_1_ALIGN         CW90_DEG
 
 #define MAX7456_SPI_INSTANCE SPI2
@@ -122,16 +123,18 @@
 #define BARO_I2C_INSTANCE    I2CDEV_1
 
 #define TIMER_PIN_MAPPING \
-    TIMER_PIN_MAP( 0, MOTOR1_PIN,    2,  7) \
-    TIMER_PIN_MAP( 1, MOTOR2_PIN,    2,  8) \
-    TIMER_PIN_MAP( 2, MOTOR3_PIN,    2,  9) \
-    TIMER_PIN_MAP( 3, MOTOR4_PIN,    2, 10) \
-    TIMER_PIN_MAP( 4, MOTOR5_PIN,    1, 11) \
-    TIMER_PIN_MAP( 5, MOTOR6_PIN,    1, 12) \
-    TIMER_PIN_MAP( 6, MOTOR7_PIN,    1, 13) \
-    TIMER_PIN_MAP( 7, MOTOR8_PIN,    1,  0) \
+    TIMER_PIN_MAP( 0, MOTOR1_PIN,    2,  0) \
+    TIMER_PIN_MAP( 1, MOTOR2_PIN,    2,  1) \
+    TIMER_PIN_MAP( 2, MOTOR3_PIN,    2,  2) \
+    TIMER_PIN_MAP( 3, MOTOR4_PIN,    2,  3) \
+    TIMER_PIN_MAP( 4, MOTOR5_PIN,    1,  4) \
+    TIMER_PIN_MAP( 5, MOTOR6_PIN,    1,  5) \
+    TIMER_PIN_MAP( 6, MOTOR7_PIN,    1,  6) \
+    TIMER_PIN_MAP( 7, MOTOR8_PIN,    1,  7) \
     TIMER_PIN_MAP( 8, SERVO1_PIN,    1, -1) \
-    TIMER_PIN_MAP( 9, LED_STRIP_PIN, 2,  1)
+    TIMER_PIN_MAP( 9, LED_STRIP_PIN, 2,  8) \
+    TIMER_PIN_MAP(10, BEEPER_PIN,    2, -1) \
+    TIMER_PIN_MAP(11, GYRO_1_CLKIN_PIN, 1, -1)
 
 #define DEFAULT_BLACKBOX_DEVICE        BLACKBOX_DEVICE_FLASH
 #define DEFAULT_DSHOT_BITBANG          DSHOT_BITBANG_AUTO
@@ -142,7 +145,7 @@
 #define SYSTEM_HSE_MHZ                 8
 
 #define ADC_INSTANCE                   ADC1
-#define ADC1_DMA_OPT                   2
+#define ADC1_DMA_OPT                   9
 
 #define PINIO1_BOX                     40
 #define PINIO2_BOX                     41
