@@ -120,8 +120,6 @@
 #define MAX7456_SPI_CS_PIN   SPI3_NSS_PIN
 #define GYRO_1_EXTI_PIN      PC5
 #define GYRO_1_CS_PIN        SPI1_NSS_PIN
-// #define GYRO_2_EXTI_PIN      PC5
-// #define GYRO_2_CS_PIN        PB11
 #define USE_GYRO_CLKIN
 #define GYRO_1_CLKIN_PIN     PA8
 
@@ -145,8 +143,6 @@
 
 #define GYRO_1_ALIGN                CW90_DEG
 #define GYRO_1_SPI_INSTANCE         SPI1
-// #define GYRO_2_ALIGN                CW0_DEG
-// #define GYRO_2_SPI_INSTANCE         SPI1
 #define MAX7456_SPI_INSTANCE        SPI3
 #define FLASH_SPI_INSTANCE          SPI2
 
