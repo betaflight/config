@@ -46,10 +46,6 @@
 #define USE_FLASH_W25Q128FV
 #define USE_MAX7456
 
-#ifndef USE_CAMERA_CONTROL
-#define USE_CAMERA_CONTROL
-#endif
-
 #define BEEPER_PIN           PC8
 
 #define MOTOR1_PIN           PD7
@@ -93,22 +89,16 @@
 #define SPI1_SDO_PIN         PA7
 #define SPI1_SDI_PIN         PA6
 #define SPI1_NSS_PIN         PA4
-#define SPI1_TX_DMA_OPT      0
-#define SPI1_RX_DMA_OPT      0
 
 #define SPI2_SCK_PIN         PB10
 #define SPI2_SDO_PIN         PB15
 #define SPI2_SDI_PIN         PB14
 #define SPI2_NSS_PIN         PB0
-#define SPI2_TX_DMA_OPT      0
-#define SPI2_RX_DMA_OPT      0
 
 #define SPI3_SCK_PIN         PB3
 #define SPI3_SDO_PIN         PB5
 #define SPI3_SDI_PIN         PB4
 #define SPI3_NSS_PIN         PC9
-#define SPI3_TX_DMA_OPT      0
-#define SPI3_RX_DMA_OPT      0
 
 
 #define ADC_VBAT_PIN         PC0
@@ -150,6 +140,8 @@
 #define PINIO2_PIN PC15
 #define PINIO1_BOX 40  // USER1
 #define PINIO2_BOX 41  // USER2
+#define BOX_USER1_NAME "CAM 1"
+#define BOX_USER2_NAME "CAM 2"
 
 #define DEFAULT_BLACKBOX_DEVICE             BLACKBOX_DEVICE_FLASH
 #define DEFAULT_CURRENT_METER_SOURCE        CURRENT_METER_ADC
