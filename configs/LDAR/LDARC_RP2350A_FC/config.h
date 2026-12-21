@@ -19,6 +19,12 @@
  * If not, see <http://www.gnu.org/licenses/>.
  */
 
+ /*
+    SUPPORTED TARGET - THANK YOU
+    REFERENCE: sha256_1c3094208053a529556ba0068376e57b65827402cd0f3ce9cdfc84edd5ad1229
+    DATE: 2026-05-01
+*/
+
 #pragma once
 
 //-------------------------------------------------------------------
