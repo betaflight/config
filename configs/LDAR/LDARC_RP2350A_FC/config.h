@@ -19,12 +19,6 @@
  * If not, see <http://www.gnu.org/licenses/>.
  */
 
- /*
-    SUPPORTED TARGET - THANK YOU
-    REFERENCE: sha256_1c3094208053a529556ba0068376e57b65827402cd0f3ce9cdfc84edd5ad1229
-    DATE: 2026-05-01
-*/
-
 #pragma once
 
 //-------------------------------------------------------------------
@@ -60,7 +54,6 @@
 #define BARO_I2C_INSTANCE    I2CDEV_0
 #define I2C0_SDA_PIN         PA4
 #define I2C0_SCL_PIN         PA5
-#define USE_MAG
 #define MAG_I2C_INSTANCE     I2CDEV_0
 
 //-------------------------------------------------------------------
@@ -89,17 +82,24 @@
 #define GYRO_1_ALIGN_YAW    450
 
 //-------------------------------------------------------------------
-// Default: Pixel / FB OSD (PIO2). Rebuild with ENABLE_FB_OSD=0 for LED strip.
+// Pixel / FB OSD (PIO2) requires the OSD_SD build option; without it PIO2
+// is left for the LED strip. Override with ENABLE_FB_OSD=0 or 1.
+// Non-cloud builds get USE_OSD_SD from common_pre.h, after this file.
 #ifndef ENABLE_FB_OSD
+#if defined(USE_OSD_SD) || (!defined(CLOUD_BUILD) && !defined(USE_OSD_HD))
 #define ENABLE_FB_OSD 1
+#else
+#define ENABLE_FB_OSD 0
+#endif
 #endif
 
-#if ENABLE_FB_OSD
-#ifndef USE_OSD_SD
-#define USE_OSD_SD
+#if ENABLE_FB_OSD && defined(CLOUD_BUILD) && !defined(USE_OSD_SD)
+#error "ENABLE_FB_OSD requires the OSD_SD build option"
 #endif
 
 #define DEFAULT_FEATURES     (FEATURE_OSD | FEATURE_TELEMETRY)
+
+#if ENABLE_FB_OSD
 #define DEFAULT_OSD_DISPLAYPORT_DEVICE OSD_DISPLAYPORT_DEVICE_FBOSD
 
 // OSD_EN_PIN = OSD_W_PIN + 1, OSD_SYNC_PIN = OSD_EN_PIN + 1
@@ -130,10 +130,7 @@
 #define OSD_DRAWSCREEN_TIME_LIMIT_US 20
 
 #else
-	
-#define DEFAULT_FEATURES     (FEATURE_TELEMETRY)
-
-// LED strip build (ENABLE_FB_OSD=0): WS2812 on GPIO, no FET / level shifter
+// LED strip build (no OSD_SD, or ENABLE_FB_OSD=0): WS2812 on GPIO, no FET / level shifter
 #define LED_STRIP_PIN        PA27
 #endif
 
