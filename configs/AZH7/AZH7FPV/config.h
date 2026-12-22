@@ -29,8 +29,8 @@
 
 #define FC_TARGET_MCU      STM32H743
 
-#define BOARD_NAME         AXISFLYINGH743PRO
-#define MANUFACTURER_ID    AXFL
+#define BOARD_NAME         AZH7FPV
+#define MANUFACTURER_ID    AZH7
 
 #define USE_ACC
 #define USE_ACC_SPI_ICM42688P
