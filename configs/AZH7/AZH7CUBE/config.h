@@ -31,7 +31,7 @@
 #define FC_TARGET_MCU   STM32H743
 
 #define BOARD_NAME      AZH7CUBE
-#define MANUFACTURER_ID AZH7        // 'Custom', homebrew targets
+#define MANUFACTURER_ID AZUREWING        // 'Custom', homebrew targets
 
 #define SYSTEM_HSE_MHZ  8
 
