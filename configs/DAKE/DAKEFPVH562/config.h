@@ -126,10 +126,10 @@
 #define PINIO2_CONFIG 129
 #define PINIO2_BOX 0
 #define PINIO3_CONFIG 129
-#define PINIO3_BOX 41
-#define BOX_USER2_NAME                      "12V BEC (PIO3)"
-#define PINIO4_BOX 42
-#define BOX_USER3_NAME                      "PIO4"
+#define PINIO3_BOX 42
+#define BOX_USER3_NAME                      "12V BEC (PIO3)"
+#define PINIO4_BOX 43
+#define BOX_USER4_NAME                      "PIO4"
 
 #define GYRO_1_SPI_INSTANCE SPI1
 #define GYRO_1_ALIGN CW90_DEG
