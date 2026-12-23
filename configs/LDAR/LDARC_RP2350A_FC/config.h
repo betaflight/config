@@ -19,6 +19,12 @@
  * If not, see <http://www.gnu.org/licenses/>.
  */
 
+ /*
+    SUPPORTED TARGET - THANK YOU
+    REFERENCE: sha256_1c3094208053a529556ba0068376e57b65827402cd0f3ce9cdfc84edd5ad1229
+    DATE: 2026-05-01
+*/
+
 #pragma once
 
 //-------------------------------------------------------------------
@@ -50,21 +56,19 @@
 // I2C0: pressure sensor or compass
 #define USE_BARO
 #define USE_BARO_DPS310
-#define DEFAULT_BARO_DPS310
 #define BARO_I2C_INSTANCE    I2CDEV_0
 #define I2C0_SDA_PIN         PA4
 #define I2C0_SCL_PIN         PA5
 #define MAG_I2C_INSTANCE     I2CDEV_0
 
 //-------------------------------------------------------------------
-// IMU on SPI1: BMI270 / LSM6DSV16X / LSM6DSK320X / ICM42688P
+// IMU on SPI1: BMI270 / LSM6DSK320X / ICM42688P
 // IMU 3.3V I/O + 1.8V core supply
 // ICM-42688 enable external clock (CLKIN)
 #define USE_GYRO
 #define USE_ACC
 #define USE_ACCGYRO_BMI270
 #define ENABLE_BMI270_ALIGN_AS_ICM 1
-//#define USE_ACCGYRO_LSM6DSV16X
 #define USE_ACCGYRO_LSM6DSK320X
 #define USE_GYRO_SPI_ICM42688P
 #define USE_ACC_SPI_ICM42688P
@@ -76,14 +80,12 @@
 #define GYRO_1_EXTI_PIN      PA9
 #define GYRO_1_CLKIN_PIN     PA8
 #define GYRO_1_SPI_INSTANCE  SPI1
-// define GYRO_1_ALIGN, YAW CW45 decidegrees
-#define GYRO_1_ALIGN_ROLL   0
-#define GYRO_1_ALIGN_PITCH  0
-#define GYRO_1_ALIGN_YAW    450
+// IMU is rotated 45 degrees on the PCB (value in decidegrees)
+#define GYRO_1_ALIGN_YAW     450
 
 //-------------------------------------------------------------------
-// Pixel / FB OSD (PIO2) requires the OSD_SD build option; without it PIO2
-// is left for the LED strip. Override with ENABLE_FB_OSD=0 or 1.
+// Pixel / FB OSD (PIO2) follows the OSD_SD build option.
+// Override with ENABLE_FB_OSD=0 or 1.
 // Non-cloud builds get USE_OSD_SD from common_pre.h, after this file.
 #ifndef ENABLE_FB_OSD
 #if defined(USE_OSD_SD) || (!defined(CLOUD_BUILD) && !defined(USE_OSD_HD))
@@ -127,12 +129,13 @@
 #endif
 #define OSD_FRAMERATE_MAX_HZ 100
 #define OSD_FRAMERATE_DEFAULT_HZ 50
-#define OSD_DRAWSCREEN_TIME_LIMIT_US 20
-
-#else
-// LED strip build (no OSD_SD, or ENABLE_FB_OSD=0): WS2812 on GPIO, no FET / level shifter
-#define LED_STRIP_PIN        PA27
 #endif
+
+//-------------------------------------------------------------------
+// LED strip: WS2812 on GPIO, no FET / level shifter
+// Runs on PIO1, shared with PIOUART0 (PIOUART1 is not used on this board)
+#define LED_STRIP_PIN        PA27
+#define PIO_LEDSTRIP_INDEX   1
 
 //-------------------------------------------------------------------
 // Beeper DTC143ZCA + active buzzer
@@ -168,6 +171,5 @@
 #define ADC_VBAT_PIN         PA28
 #define ADC_CURR_PIN         PA29
 #define DEFAULT_VOLTAGE_METER_SOURCE VOLTAGE_METER_ADC
-#define DEFAULT_VOLTAGE_METER_SCALE  110 // 100k/10k divider (R1/R2)
 #define DEFAULT_CURRENT_METER_SOURCE CURRENT_METER_ADC
 #define DEFAULT_CURRENT_METER_SCALE  500 // mV/10A, 0.5mR + INA180A3
