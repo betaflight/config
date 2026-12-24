@@ -29,7 +29,7 @@
 
 #define FC_TARGET_MCU     STM32C591
 #define BOARD_NAME        GEPRC_TAKER_C591
-#define MANUFACTURER_ID   GEPRC
+#define MANUFACTURER_ID   GEPR
 
 #define USE_ACC
 #define USE_ACC_SPI_ICM42688P
@@ -106,18 +106,17 @@
 #define ADC1_DMA_OPT 8
 
 #define PINIO1_CONFIG           129
-#define PINIO2_CONFIG           0
+#define PINIO2_CONFIG           129
 #define PINIO3_CONFIG           129
 
 #define PINIO1_BOX              40
-#define PINIO2_BOX              41
+#define PINIO2_BOX              0
 #define PINIO3_BOX              42
 
 #define BOX_USER1_NAME          "CAM 1,2"
 #define BOX_USER2_NAME          "RF OFF"
 #define BOX_USER3_NAME          "12V BEC OFF"
 
-#define DEFAULT_FEATURES  FEATURE_ESC_SENSOR
 #define VTX_TRAMP_UART                  SERIAL_PORT_USART1
 #define SERIALRX_UART                   SERIAL_PORT_USART3
 #define MSP_UART                        SERIAL_PORT_USART6
