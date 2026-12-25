@@ -113,7 +113,6 @@
 
 #define BOX_USER1_NAME          "CAM 1,2"
 #define BOX_USER2_NAME          "12V BEC OFF"
-#define BOX_USER3_NAME          "RF OFF"
 
 #define VTX_TRAMP_UART                  SERIAL_PORT_USART1
 #define SERIALRX_UART                   SERIAL_PORT_USART3
