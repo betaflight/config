@@ -88,8 +88,8 @@
 #define GYRO_1_CS_PIN       PA4
 
 #define PINIO1_PIN          PC13
-#define PINIO2_PIN          PC14
-#define PINIO3_PIN          PC5
+#define PINIO2_PIN          PC5
+#define PINIO3_PIN          PC14
 
 #define TIMER_PIN_MAPPING \
     TIMER_PIN_MAP( 0, MOTOR1_PIN,       3,  0) \
@@ -112,7 +112,7 @@
 #define PINIO3_BOX              0
 
 #define BOX_USER1_NAME          "CAM 1,2"
-#define BOX_USER2_NAME          "12V BEC OFF"
+#define BOX_USER2_NAME          "12V BEC"
 
 #define VTX_TRAMP_UART                  SERIAL_PORT_USART1
 #define SERIALRX_UART                   SERIAL_PORT_USART3
