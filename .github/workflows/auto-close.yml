@@ -1,20 +1,27 @@
 name: Auto close bad PR
-env:
-  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 on:
-  pull_request_target:
+  workflow_run:
+    workflows: ["PR event"]
+    types: [requested]
 
 permissions:
   pull-requests: write
-  issues: write
 
 jobs:
   close-pr:
-    if: github.repository == 'betaflight/config'
+    if: >-
+      github.repository == 'betaflight/config' &&
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.head_branch == 'master'
     runs-on: ubuntu-latest
     steps:
       - name: autoclose
-        shell: bash
-        if: github.head_ref == 'master'
-        run: gh pr close ${{github.event.pull_request.number}} --comment "Auto-closing pull request because the source branch is named 'master'. Please create a feature branch instead. https://betaflight.com/docs/development#using-git-and-github"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_OWNER: ${{ github.event.workflow_run.head_repository.owner.login }}
+        run: |
+          prs=$(gh api -X GET "repos/${GITHUB_REPOSITORY}/pulls" -f state=open -f head="${HEAD_OWNER}:master" --jq '.[].number')
+          for pr in $prs; do
+            gh pr close "$pr" --repo "$GITHUB_REPOSITORY" --comment "Auto-closing pull request because the source branch is named 'master'. Please create a feature branch instead. https://betaflight.com/docs/development#using-git-and-github"
+          done
