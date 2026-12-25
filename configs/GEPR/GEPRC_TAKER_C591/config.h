@@ -20,9 +20,7 @@
 */
 
 /*
- SUPPORTED TARGET - THANK YOU
- REFERENCE: sha256_d6b1c2ec6f49dec71100d500d0d6248a7602387cca8691e149a4cdc75b2d2a4f
- DATE: 2026-05-01
+ VERSION: 2026.12.0
 */
 
 #pragma once
@@ -68,7 +66,7 @@
 #define UART6_TX_PIN        PC6
 #define UART6_RX_PIN        PC7
 
-#define LED0_PIN            PC8 
+#define LED0_PIN            PC8
 #define I2C1_SCL_PIN        PB6
 #define I2C1_SDA_PIN        PB7
 
@@ -94,18 +92,18 @@
 #define PINIO3_PIN          PC5
 
 #define TIMER_PIN_MAPPING \
-    TIMER_PIN_MAP( 0, LED_STRIP_PIN, 2, 6) \
-    TIMER_PIN_MAP( 1, MOTOR1_PIN, 3, 1) \
-    TIMER_PIN_MAP( 2, MOTOR2_PIN, 3, 2) \
-    TIMER_PIN_MAP( 3, GYRO_1_CLKIN_PIN, 2, -1 ) \
-    TIMER_PIN_MAP( 4, SERVO1_PIN,    2, -1) \
-    TIMER_PIN_MAP( 5, SERVO2_PIN,    1, -1) \
-    TIMER_PIN_MAP( 6, MOTOR3_PIN, 1, 3) \
-    TIMER_PIN_MAP( 7, MOTOR4_PIN, 1, 4) 
+    TIMER_PIN_MAP( 0, MOTOR1_PIN,       3,  0) \
+    TIMER_PIN_MAP( 1, MOTOR2_PIN,       3,  1) \
+    TIMER_PIN_MAP( 2, MOTOR3_PIN,       1,  2) \
+    TIMER_PIN_MAP( 3, MOTOR4_PIN,       1,  3) \
+    TIMER_PIN_MAP( 4, LED_STRIP_PIN,    2,  4) \
+    TIMER_PIN_MAP( 5, GYRO_1_CLKIN_PIN, 2, -1) \
+    TIMER_PIN_MAP( 6, SERVO1_PIN,       2, -1) \
+    TIMER_PIN_MAP( 7, SERVO2_PIN,       1, -1)
 
 #define ADC1_DMA_OPT 8
 
-#define PINIO1_CONFIG           129
+#define PINIO1_CONFIG           1
 #define PINIO2_CONFIG           129
 #define PINIO3_CONFIG           129
 
