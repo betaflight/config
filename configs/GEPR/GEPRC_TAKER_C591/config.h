@@ -108,12 +108,12 @@
 #define PINIO3_CONFIG           129
 
 #define PINIO1_BOX              40
-#define PINIO2_BOX              0
-#define PINIO3_BOX              42
+#define PINIO2_BOX              41
+#define PINIO3_BOX              0
 
 #define BOX_USER1_NAME          "CAM 1,2"
-#define BOX_USER2_NAME          "RF OFF"
-#define BOX_USER3_NAME          "12V BEC OFF"
+#define BOX_USER2_NAME          "12V BEC OFF"
+#define BOX_USER3_NAME          "RF OFF"
 
 #define VTX_TRAMP_UART                  SERIAL_PORT_USART1
 #define SERIALRX_UART                   SERIAL_PORT_USART3
