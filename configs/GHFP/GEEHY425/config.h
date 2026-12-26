@@ -73,8 +73,8 @@
 #define SPI2_SDO_PIN         PB15
 #define SPI3_SDO_PIN         PB5
 #define ADC_VBAT_PIN         PC2
-#define ADC_CURR_PIN         PC3
-#define ADC_RSSI_PIN         PC5
+#define ADC_CURR_PIN         PC5
+#define ADC_RSSI_PIN         PC3
 #define FLASH_CS_PIN         PA15
 #define MAX7456_SPI_CS_PIN   PB12
 #define GYRO_1_EXTI_PIN      PC4
