@@ -84,9 +84,9 @@
     TIMER_PIN_MAP( 0, PC9 , 2,  0) \
     TIMER_PIN_MAP( 1, PC8 , 2,  1) \
     TIMER_PIN_MAP( 2, PC7,  2,  1) \
-    TIMER_PIN_MAP( 3, PC6,  2,  0) \
-    TIMER_PIN_MAP( 4, PB0 , 2, -1) \
-    TIMER_PIN_MAP( 5, PB1 , 2, -1) \
+    TIMER_PIN_MAP( 3, PC6 , 1,  0) \
+    TIMER_PIN_MAP( 4, PB0 , 1, -1) \
+    TIMER_PIN_MAP( 5, PB1 , 1, -1) \
     TIMER_PIN_MAP( 6, PB10, 1, -1) \
     TIMER_PIN_MAP( 7, PB11, 1, -1) \
     TIMER_PIN_MAP( 8, PB8 , 1,  0) \
