@@ -37,9 +37,9 @@
 #define USE_BARO_DPS310
 
 
-#define MOTOR1_PIN         	 PC9
-#define MOTOR2_PIN         	 PC8
-#define MOTOR3_PIN         	 PC7
+#define MOTOR1_PIN           PC9
+#define MOTOR2_PIN           PC8
+#define MOTOR3_PIN           PC7
 #define MOTOR4_PIN           PC6
 #define SERVO1_PIN           PB0
 #define SERVO2_PIN           PB1
