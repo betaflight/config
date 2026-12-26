@@ -36,9 +36,11 @@
 #define USE_ACC_SPI_ICM20602
 #define USE_BARO
 #define USE_BARO_SPI_BMP280
+#ifndef USE_MAG
 #define USE_MAG
 #define USE_MAG_MPU925X_AK8963
 #define USE_MAG_SPI_AK8963
+#endif
 #define USE_MAX7456
 #define USE_FLASH
 #define USE_FLASH_W25N01G

@@ -36,8 +36,10 @@
 #define USE_FLASH_M25P16
 #define USE_BARO
 #define USE_BARO_DPS310
+#ifndef USE_MAG
 #define USE_MAG
 #define USE_MAG_QMC5883
+#endif
 #define USE_MAX7456
 
 #define BEEPER_PIN           PD2
