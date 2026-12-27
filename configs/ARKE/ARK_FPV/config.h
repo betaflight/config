@@ -112,10 +112,11 @@
 #define MAG_I2C_INSTANCE    I2CDEV_4
 #define MAG_ALIGN           CW180_DEG
 
-// IIM42653 on SPI1
+// IIM-42653 (hwrev 0) or LSM6DSV32X (hwrev 1) on SPI1
 #define USE_ACC
 #define USE_GYRO
 #define USE_ACCGYRO_IIM42653
+#define USE_ACCGYRO_LSM6DSV32X
 #define USE_SPI
 #define USE_SPI_DEVICE_1
 #define SPI1_SCK_PIN        PA5
@@ -131,6 +132,11 @@
 #define SPI6_SCK_PIN        PB3
 #define SPI6_SDI_PIN        PA6
 #define SPI6_SDO_PIN        PG14
+
+// MAX7456 OSD on the external SPI port
+#define USE_MAX7456
+#define MAX7456_SPI_INSTANCE SPI6
+#define MAX7456_SPI_CS_PIN  PI10
 
 // SD card
 #define USE_SDCARD

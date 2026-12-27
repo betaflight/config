@@ -19,6 +19,12 @@
  * If not, see <http://www.gnu.org/licenses/>.
  */
 
+/*
+    SUPPORTED TARGET - THANK YOU
+    REFERENCE: sha256_80318c3ab8ad022706ce1713d506a90c29db610b1d5b0a46a187df29ef19adda
+    DATE: 2025-12-01
+*/
+
 #pragma once
 
 #define FC_TARGET_MCU      STM32H743
@@ -31,6 +37,7 @@
 #define USE_GYRO
 #define USE_GYRO_SPI_ICM42688P
 #define USE_ACCGYRO_LSM6DSK320X
+#define USE_ACCGYRO_BMI270
 #define USE_FLASH
 #define USE_FLASH_PY25Q128HA
 #define USE_BARO
@@ -157,6 +164,8 @@
 #define GYRO_2_SPI_INSTANCE             SPI4
 #define GYRO_2_ALIGN                    CW90_DEG
 #define DEFAULT_GYRO_TO_USE             GYRO_CONFIG_USE_GYRO_BOTH
+#define ENABLE_BMI270_ALIGN_AS_ICM      1
+
 #define MAX7456_SPI_INSTANCE            SPI2
 #define FLASH_SPI_INSTANCE              SPI3
 

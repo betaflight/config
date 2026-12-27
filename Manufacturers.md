@@ -86,7 +86,7 @@ This is the official list of manufacturer ids (`manufacturer_id` in the target c
 |HGLR|HGLRC|https://www.hglrc.com/|
 |HNEC|Huizhou NIDICI Electronic Co., Ltd|https://shop.nidici.com/|
 |HOWI|Hobbywing Technology Co., Ltd|http://hobbywing.com/|
-|IFRC|iFlight Innovation Technology Ltd.|https://www.iflight-rc.com/|
+|IFRC|iFlight Innovation Technology Ltd.|https://www.iflight.com/|
 |JHEF|Shenzhen Jinhang Electronic Co., Ltd|https://www.jhemcu.com/|
 |KLEE|Kevin Lee (WhitenoiseFPV)|https://whitenoisefpv.com/|
 |KONX|Konex Drone, SL|https://konexdrone.com/|
@@ -106,6 +106,7 @@ This is the official list of manufacturer ids (`manufacturer_id` in the target c
 |NERC|NeutronRC|https://www.facebook.com/Neutronrc-575638996448880|
 |NGUA|NG.UAVP|https://ng.uavp.ch/Shop|
 |NYXT|Nyxtronics|https://nyxtronics.com|
+|ODRO|OpenDrone|https://github.com/OpenDrone-hw|
 |ODTY|OddityRC|http://www.oddityrc.com|
 |OPEN|OpenPilot|https://librepilot.atlassian.net/wiki/spaces/LPDOC/pages/31588369/Supported+Hardware|
 |ORBT|Orbit Technology|https://www.orbitteknoloji.com.tr/|
@@ -158,3 +159,4 @@ This is the official list of manufacturer ids (`manufacturer_id` in the target c
 |ZEEZ|Zeez RC|https://www.zeezrc.com/|
 |ZERO|Zerodrag|https://zerodrag.in/|
 |ZEXM|Shenzhen Zexin Future Technology Co., Ltd|http://zexfpv.com/|
+|ZTWF|Shenzhen ZTW Model Science & Technology Co., Ltd|https://www.ztw-esc.com/|

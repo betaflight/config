@@ -1,0 +1,13 @@
+name: PR event
+
+on:
+  pull_request:
+
+permissions: {}
+
+jobs:
+  event:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: "true"
