@@ -149,7 +149,7 @@
 #define PINIO1_BOX                   40
 #define PINIO2_BOX                   41
 #define PINIO3_BOX                   42
-#define BOX_USER1_NAME               "10V_ENABLE"
+#define BOX_USER1_NAME               "10V OFF"
 #define BOX_USER2_NAME               "CAM1/CAM2"
 #define PINIO1_CONFIG                129 // Inverted push-pull; default 10V on
 #define BARO_I2C_INSTANCE            I2CDEV_10
