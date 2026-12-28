@@ -145,6 +145,9 @@
     TIMER_PIN_MAP(13, BEEPER_PIN,       2, -1) \
     TIMER_PIN_MAP(14, GYRO_1_CLKIN_PIN, 1, -1)
 
+#define TIMUP1_DMA_OPT      0
+#define TIMUP8_DMA_OPT      1
+
 #define ADC1_DMA_OPT        9
 #define ADC3_DMA_OPT        10
 
