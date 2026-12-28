@@ -102,6 +102,9 @@
     TIMER_PIN_MAP( 9,  PB10, 1, -1) \
     TIMER_PIN_MAP( 10, PB6 , 2,  8)
 
+#define TIMUP3_DMA_OPT      0
+#define TIMUP8_DMA_OPT      1
+
 #define ADC1_DMA_OPT        9
 #define ADC2_DMA_OPT        10
 
