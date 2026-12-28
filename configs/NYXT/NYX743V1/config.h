@@ -93,10 +93,12 @@
 #define GYRO_1_CS_PIN        PA4
 #define GYRO_2_EXTI_PIN      PE3
 #define GYRO_2_CS_PIN        PE4
+#define PINIO_COUNT          8
 #define PINIO1_PIN           PD10   // IO1 PAD
 #define PINIO2_PIN           PE15   // IO2 PAD
 #define PINIO3_PIN           PE10   // IO3 PAD
 #define PINIO4_PIN           PC14   // 12V BEC EN
+#define PINIO5_PIN           PE12   // IO4 PAD
 #define SDCARD_DETECT_PIN    PD2
 #define SDIO_DEVICE          SDIODEV_2
 #define SDIO_USE_4BIT        1
