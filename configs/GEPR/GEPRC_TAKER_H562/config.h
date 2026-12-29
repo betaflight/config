@@ -17,11 +17,10 @@
  * License along with this software.
  *
  * If not, see <http://www.gnu.org/licenses/>.
- */
+*/
 
 /*
-SUPPORTED TARGET - THANK YOU
-REFERENCE: sha256_f2926b24b555f146563a8b33f0244c3c862d54ae8b7e40d06bf6fbfe0881abe1
+ VERSION: 2026.12.0
 */
 
 #pragma once
