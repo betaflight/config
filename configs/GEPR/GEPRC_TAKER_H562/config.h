@@ -118,6 +118,7 @@
 #define BOX_USER3_NAME          "CAM 1,2"
 
 #define DEFAULT_FEATURES  FEATURE_ESC_SENSOR
+#define MSP_UART          SERIAL_PORT_UART5
 
 #define MAG_I2C_INSTANCE                I2CDEV_3
 #define BARO_I2C_INSTANCE               I2CDEV_3
