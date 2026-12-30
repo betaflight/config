@@ -65,8 +65,10 @@
 #define I2C2_SDA_PIN            PB11
 
 #define MAG_I2C_INSTANCE        I2CDEV_1
+#ifndef USE_MAG
 #define USE_MAG
 #define USE_MAG_HMC5883
+#endif
 
 #define BARO_I2C_INSTANCE       I2CDEV_1
 #define USE_BARO

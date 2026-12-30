@@ -197,6 +197,7 @@
 #define BARO_I2C_INSTANCE    I2CDEV_1
 
 // Optional external compass connected to I2C1 (second i2c bus) PA2=SDA PA3=SCL
+#ifndef USE_MAG
 #define USE_MAG
 #define USE_MAG_HMC5883
 #define USE_MAG_QMC5883
@@ -204,4 +205,5 @@
 #define USE_MAG_LIS3MDL
 #define USE_MAG_AK8975
 #define USE_MAG_IST8310
+#endif
 #define MAG_I2C_INSTANCE     I2CDEV_1

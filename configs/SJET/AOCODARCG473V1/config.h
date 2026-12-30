@@ -39,7 +39,9 @@
 #define USE_BARO_BMP280
 #define USE_BARO_MS5611
 #define USE_GYRO_CLKIN
+#ifndef USE_MAG
 #define USE_MAG
+#endif
 
 #define MOTOR1_PIN          PA0
 #define MOTOR2_PIN          PA1

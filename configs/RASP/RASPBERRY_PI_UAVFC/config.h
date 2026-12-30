@@ -156,7 +156,9 @@
 #define I2C0_SDA_PIN         PA24
 #define I2C0_SCL_PIN         PA25
 
+#ifndef USE_MAG
 #define USE_MAG
+#endif
 #define MAG_I2C_INSTANCE     I2CDEV_1
 
 // I2C1, could be GPS (Magnetemometer/Compass)

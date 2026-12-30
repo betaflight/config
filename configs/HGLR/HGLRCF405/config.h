@@ -92,7 +92,6 @@
 
 #define ADC2_DMA_OPT        1
 
-#define MAG_ALIGN DEFAULT
 #define MAG_I2C_INSTANCE I2CDEV_1
 
 #define USE_BARO
